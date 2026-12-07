@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "treasury-auction-check"
+version = "0.1.0"
+description = "Check a saved U.S. Treasury auctions table from Fiscal Data for layout errors and amounts that do not add up, with exact decimals."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["treasury", "fiscal-data", "auctions", "bonds", "data-quality", "validation", "finance", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = []
+
+[project.scripts]
+treasury-auction-check = "treasury_auction_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/treasury-auction-check"
+Repository = "https://github.com/bde-labs/treasury-auction-check"
+Issues = "https://github.com/bde-labs/treasury-auction-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["treasury_auction_check*"]
